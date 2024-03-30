@@ -1,0 +1,80 @@
+<!doctype html>
+<html class="no-js" lang="">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Personal Library</title>
+  <!-- Load Google Font -->
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <!-- Link to Bootstrap CSS -->
+  <link rel="stylesheet" href="css/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="description" content="">
+
+  <meta property="og:title" content="">
+  <meta property="og:type" content="">
+  <meta property="og:url" content="">
+  <meta property="og:image" content="">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.png">
+
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#fafafa">
+</head>
+
+<body class="container">
+  <header>
+    <h1 style="font-family: 'Roboto', sans-serif; color: #39E6C9;">Top 40 Song App</h1>
+  </header>
+
+  <form id="search-form">
+    <label for="artists-dropdown">Artists:</label>
+    <select id="artists-dropdown">
+      <option value="none">none</option>
+      <!-- Options for artists will be dynamically populated via ajax -->
+    </select>
+    <br>
+    <label for="keyword-textbox">Keyword:</label>
+    <input type="text" id="keyword-textbox">
+    <br>
+    <button type="submit">Search</button>
+    <button type="button" id="prev-button">Prev</button>
+    <button type="button" id="next-button">Next</button>
+    <label for="songs-per-page-dropdown">Songs per page:</label>
+    <select id="songs-per-page-dropdown">
+      <option value="5">5</option>
+      <option value="10">10</option>
+      <option value="25">25</option>
+    </select>
+  </form>
+
+  <table id="songs-table">
+    <thead>
+      <tr>
+        <th>Index</th>
+        <th>Song Title</th>
+        <th>Artist</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- Table rows will be dynamically populated via ajax -->
+    </tbody>
+  </table>
+
+  <!-- Include jQuery -->
+  <script src="js/vendor/jquery.min.js" crossorigin="anonymous"></script>
+  <!-- Include Bootstrap JavaScript -->
+  <script src="js/vendor/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <!-- Include your custom JavaScript -->
+  <script src="js/script.js"></script>
+
+    <!-- Placeholder for songs info -->
+    <p id="songs-info"></p>
+
+</body>
+
+</html>
